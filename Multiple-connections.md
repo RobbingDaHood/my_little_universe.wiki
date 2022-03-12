@@ -15,3 +15,5 @@ Alternatively is to listen for TCP on an open port.
 That would also make it easier for others to network the solution. 
 
 It is also much easier to setup. 
+
+Raw TCP is simple: https://askubuntu.com/questions/443227/sending-a-simple-tcp-message-using-netcat 
