@@ -33,3 +33,8 @@ super@DESKTOP-CDA2BL0 ~/Desktop
   }
 }
 ```
+
+
+101350 milliseconds
+
+so 16 seconds pr. turn. 
