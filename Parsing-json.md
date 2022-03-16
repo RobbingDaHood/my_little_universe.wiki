@@ -1,0 +1,1 @@
+on linux there is jq https://www.baeldung.com/linux/jq-command-json 
