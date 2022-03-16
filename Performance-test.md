@@ -38,3 +38,42 @@ super@DESKTOP-CDA2BL0 ~/Desktop
 101350 milliseconds
 
 so 16 seconds pr. turn. 
+
+Same with --release flag
+
+```
+.
+{
+  "Time": {
+    "StackState": {
+      "event_stack": [],
+      "last_processed_event_index": 0,
+      "last_turn_timestamp": 1647441774566,
+      "pause_at_turn": 9999,
+      "paused": false,
+      "ready_for_next_turn": true,
+      "turn": 9,
+      "turn_min_duration_in_milli_secs": 0
+    }
+  }
+}
+super@DESKTOP-CDA2BL0 ~/Desktop
+λ printf "Time GetTimeStackState false" | ncat -C localhost 1337 | ./jq-win64.exe .
+{
+  "Time": {
+    "StackState": {
+      "event_stack": [],
+      "last_processed_event_index": 0,
+      "last_turn_timestamp": 1647441784459,
+      "pause_at_turn": 9999,
+      "paused": false,
+      "ready_for_next_turn": true,
+      "turn": 15,
+      "turn_min_duration_in_milli_secs": 0
+    }
+  }
+}
+```
+
+(1647441784459- 1647441774566)/6 = 1648.83333333 
+around 1.5 seconds. 
