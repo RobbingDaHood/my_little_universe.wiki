@@ -79,6 +79,8 @@ Same with --release flag
 around 1.5 seconds. 
 
 
-Main reason is lack of memory on this machine: It only have 8 and is running windows. 
+Main reason is lack of memory on this machine: It only have 8 and is running windows. i5-6500 cpu. 
+
+SAve game took 350 Mb but they are not that large because there are not that many events. 
 
 
