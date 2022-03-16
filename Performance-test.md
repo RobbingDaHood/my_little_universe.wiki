@@ -81,7 +81,7 @@ around 1.5 seconds.
 
 Main reason is lack of memory on this machine: It only have 8 and is running windows. i5-6500 cpu. 
 
-SAve game took 350 Mb but they are not that large because there are not that many events. 
+SAve game took 1.14 GB for 1/3 of the files, but they are not that large because there are not that many events; That is a huge savegame. likely need to be optimized too at some point. 
 
 There are room for multiple improvements: 
 1. Add some multithreading (does not help if it is a memory issue) ¨
