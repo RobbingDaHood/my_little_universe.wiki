@@ -83,4 +83,7 @@ Main reason is lack of memory on this machine: It only have 8 and is running win
 
 SAve game took 350 Mb but they are not that large because there are not that many events. 
 
+There are room for multiple improvements: 
+1. Add some multithreading (does not help if it is a memory issue) ¨
+1. Make every contruct know what turn it will have an action instead of every turn it calculates. 
 
