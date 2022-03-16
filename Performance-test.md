@@ -16,7 +16,7 @@ Snippet
     }
   }
 }
-super@DESKTOP-CDA2BL0 ~/Desktop
+
 λ printf "Time GetTimeStackState false" | ncat -C localhost 1337 | ./jq-win64.exe .
 {
   "Time": {
@@ -57,7 +57,7 @@ Same with --release flag
     }
   }
 }
-super@DESKTOP-CDA2BL0 ~/Desktop
+
 λ printf "Time GetTimeStackState false" | ncat -C localhost 1337 | ./jq-win64.exe .
 {
   "Time": {
