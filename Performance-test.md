@@ -77,3 +77,8 @@ Same with --release flag
 
 (1647441784459- 1647441774566)/6 = 1648.83333333 
 around 1.5 seconds. 
+
+
+Main reason is lack of memory on this machine: It only have 8 and is running windows. 
+
+
