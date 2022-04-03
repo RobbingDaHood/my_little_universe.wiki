@@ -163,3 +163,7 @@ In turn 200 then it takes a long time.
 1. No increase in save time. 
 
 I have to disable this for now; Then I can get back to it later: Like some kind of stream to file likely in bulks. 
+
+## Evaluation 
+
+Another favorite game of mine has 160 sectors. If I say there is 10 stations and 100 ships at average in each, then that gives 160*(10+100)=17600 constructs. So even with the lower 1.000.000 constructs then I am in a very good state. 
