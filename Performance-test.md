@@ -91,3 +91,63 @@ There are room for multiple improvements:
 1. Add some multithreading (does not help if it is a memory issue) ¨
 1. Make every contruct know what turn it will have an action instead of every turn it calculates. 
 
+
+
+# 2022/04/03
+
+```
+robbingdahood@robbingdahood-GL753VE:~$ printf "Time GetTimeStackState false" | ncat -C localhost 1337 | jq .
+{
+  "Time": {
+    "StackState": {
+      "event_stack": [],
+      "last_processed_event_index": 0,
+      "last_turn_timestamp": 1648974646793,
+      "pause_at_turn": 200,
+      "paused": false,
+      "ready_for_next_turn": true,
+      "turn": 6,
+      "turn_min_duration_in_milli_secs": 0
+    }
+  }
+}
+robbingdahood@robbingdahood-GL753VE:~$ printf "Time GetTimeStackState false" | ncat -C localhost 1337 | jq .
+{
+  "Time": {
+    "StackState": {
+      "event_stack": [],
+      "last_processed_event_index": 0,
+      "last_turn_timestamp": 1648974650478,
+      "pause_at_turn": 200,
+      "paused": false,
+      "ready_for_next_turn": true,
+      "turn": 15,
+      "turn_min_duration_in_milli_secs": 0
+    }
+  }
+}
+```
+
+1 million constructs each with two production modules. 
+```
+        let mut construct = Construct::new(format!("{}{}", i, "The_base".to_string()), 500);
+        let ore_production = ProductionModule::new(
+            "PowerToOre".to_string(),
+            vec![Amount::new(Product::PowerCells, 1)],
+            vec![Amount::new(Product::Ores, 2)],
+            1,
+            0,
+        );
+        assert_eq!(Ok(()), construct.install(ProductionModuleType(ore_production.clone())));
+
+        construct.push_event(&ConstructEventType::External(ExternalConstructEventType::RequestLoad(Amount::new(Product::PowerCells, 200))));
+``` 
+
+(1648974650478-1648974646793)/(15-6) = 409 ms 
+
+Uses 1.9 GB ram. 
+Used one CPU 100%, this is not multithreaded in handling turns, but could easily be added. 
+
+
+
+
