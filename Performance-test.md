@@ -41,6 +41,10 @@ so 16 seconds pr. turn.
 
 Same with --release flag
 
+`cargo build --release`
+
+`cargo run --release  performance_universe performance`
+
 ```
 .
 {
