@@ -155,3 +155,11 @@ In turn 0 then saving is nearly instant. Uses 403.78 MB, json.
 
 In turn 200 then it takes a long time. 
 
+## Disabling the stacks
+
+1. Memory: 870 MB
+1. 200 turns: (1648977070766-1648977065772)/(25-11)=356.71
+1. No increase in memory pr. turn. 
+1. No increase in save time. 
+
+I have to disable this for now; Then I can get back to it later: Like some kind of stream to file likely in bulks. 
