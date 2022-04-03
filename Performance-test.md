@@ -145,9 +145,13 @@ robbingdahood@robbingdahood-GL753VE:~$ printf "Time GetTimeStackState false" | n
 
 (1648974650478-1648974646793)/(15-6) = 409 ms 
 
-Uses 1.9 GB ram. 
+Uses memory started at 900 MB ram, but 200 turns increased it to 4.8 GB ram. 
+
 Used one CPU 100%, this is not multithreaded in handling turns, but could easily be added. 
 
+## Saving 
 
+In turn 0 then saving is nearly instant. Uses 403.78 MB, json. 
 
+In turn 200 then it takes a long time. 
 
